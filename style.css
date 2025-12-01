@@ -181,6 +181,12 @@ ul, li, ol{
     WP CORE
 -------------------------------------------------------------------*/
 
+.justify-center
+{
+    display: flex;
+    justify-content: center;
+}
+
 .first {
     clear: both
 }
@@ -2101,12 +2107,12 @@ select.mobile-device {
 }
 
 #contact {
-    background: url(images/bg.png) no-repeat center center #33333377;
+    background-color: #53525236;
 }
 
 
 #contact .section-title p{
-	color: #ffffff;
+	color: #000000;
 }
 
 .contact_form textarea.form-control{
@@ -2493,6 +2499,7 @@ select.mobile-device {
 .section.lb .section-title h3 {
     color: #333333;
 }
+
 
 .contact-info h4 {
     font-size: 24px;
